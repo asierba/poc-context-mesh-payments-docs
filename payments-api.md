@@ -1,6 +1,6 @@
 # Payments API
 
-Team A owns the payments API. This doc is the public contract for other teams who need to take payments.
+Public contract for the platform payments API. Use this if your service needs to take payments, issue refunds, or settle.
 
 ## Endpoints
 
@@ -54,6 +54,6 @@ Refunds a previously captured payment.
 
 ## Out of scope
 
-- Subscription billing — owned by Team C, not us.
-- Payouts to merchants — owned by Team D.
+- Subscription billing.
+- Payouts to merchants.
 - Fraud scoring — internal only; not exposed via this API.

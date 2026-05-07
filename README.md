@@ -1,12 +1,12 @@
-# Team A — Public Docs
+# Payments — Public Docs
 
-Public surface of Team A's domain knowledge. Owned by Team A; consumed by other teams via the `fetch-team-a-docs` skill.
+Public surface of the payments team's domain. Consumed by services that need to take payments.
 
 ## What's here
 
-- [payments-api.md](payments-api.md) — Team A's payments API contract and integration notes.
-- [glossary.md](glossary.md) — Domain terms used across Team A's services.
+- [payments-api.md](payments-api.md) — payments API contract and integration notes.
+- [glossary.md](glossary.md) — domain terms.
 
 ## What's not here
 
-Internal runbooks, on-call rotations, and unpublished design docs live in Team A's working repo, not here.
+Internal runbooks, on-call rotations, and unpublished design docs.
