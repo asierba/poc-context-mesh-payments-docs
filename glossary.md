@@ -10,3 +10,5 @@ Terms used across Team A's payments services. When other teams' docs use these t
 - **Refund** — returning funds for a previously captured charge. Partial refunds allowed; reason code required.
 - **Settlement** — the daily reconciliation between charges, refunds, and the acquirer's bank statement. Internal; not exposed externally.
 - **Vault** — the upstream service that holds tokenised payment methods. Owned by the platform team.
+
+- **Acquirer** — the bank that processes card transactions on behalf of the merchant. Internal partner; not exposed via the API.
